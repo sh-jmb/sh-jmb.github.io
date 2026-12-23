@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>PoloKit | Joseph Monteiro</title>
+  <meta name="description" content="Aplicativo para Windows que verifica, conserta e prepara os computadores de um laboratório de informática.">
+  <meta name="theme-color" content="#f6f5fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0d14" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PoloKit | Joseph Monteiro">
+  <meta property="og:description" content="Aplicativo para Windows que verifica, conserta e prepara os computadores de um laboratório de informática.">
+  <meta property="og:url" content="https://sh-jmb.github.io/polokit.html">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://sh-jmb.github.io/assets/projetos/polokit/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PoloKit: manutenção de PCs com Windows, em uma janela só">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Fontes (no próprio site) -->
+  <link rel="preload" href="assets/fonts/inter/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="js/theme-init.js"></script>
+  <script defer src="vendor/bootstrap/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <nav class="navbar navbar-expand-md sticky-top site-nav" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">&lt;sh-jmb<span>/</span>&gt;</a>
+      <div class="d-flex align-items-center gap-2 order-md-last">
+        <button class="theme-btn" id="tema" type="button" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">🌙</button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto me-md-3">
+          <li class="nav-item"><a class="nav-link" href="#app">Como funciona</a></li>
+          <li class="nav-item"><a class="nav-link" href="#capturas">Capturas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+          <li class="nav-item"><a class="nav-link" href="#situacao">Situação</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5">
+    <div class="container">
+      <a class="back-link" href="index.html#projetos">← Voltar aos projetos</a>
+      <span class="label">Projeto · Em testes no laboratório</span>
+      <h1 class="mt-2"><span class="grad">PoloKit</span></h1>
+      <p class="lead mt-3">Manutenção de PCs com Windows em uma janela só: o app mostra o que está com problema, explica em português e corrige com um botão.</p>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+          <span class="badge rounded-pill chip-text px-3 py-2">C#</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">WPF</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">.NET 10</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">Windows 10 e 11 LTSC</span>
+      </div>
+      <div class="mt-4">
+        <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/polokit/capa.jpg" src="assets/projetos/polokit/demonstracao.mp4" aria-label="Demonstração das telas do PoloKit" data-auto></video>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="py-5 border-top reveal" id="app">
+      <div class="container">
+        <span class="label">01 · Como funciona</span>
+        <h2 class="mt-1 mb-3"><span class="emoji" aria-hidden="true">🔧</span> Verificar e corrigir</h2>
+        <p class="text-body-secondary mb-4">As versões LTSC do Windows não trazem a Microsoft Store, então o winget e o Windows Terminal precisam ser instalados e mantidos máquina por máquina. O PoloKit reúne esse trabalho em uma tela: relógio, PowerShell, atalhos, winget, Windows Terminal, Windows Update e programas, sem precisar digitar comandos.</p>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col"><div class="card h-100"><div class="card-body">
+            <h3 class="h5 card-title">1. Abrir</h3>
+            <p class="card-text">Um inicializador confere se o PC tem o PowerShell, o winget e o .NET 10. Se faltar algo, ele instala e só então abre a janela.</p>
+          </div></div></div>
+          <div class="col"><div class="card h-100"><div class="card-body">
+            <h3 class="h5 card-title">2. Verificar</h3>
+            <p class="card-text">O app confere tudo ao mesmo tempo e mostra o que está funcionando, o que merece atenção e o que está com problema.</p>
+          </div></div></div>
+          <div class="col"><div class="card h-100"><div class="card-body">
+            <h3 class="h5 card-title">3. Corrigir</h3>
+            <p class="card-text">O que tem correção automática ganha um botão. Em “Corrigir tudo”, o técnico escolhe quais correções rodar.</p>
+          </div></div></div>
+          <div class="col"><div class="card h-100"><div class="card-body">
+            <h3 class="h5 card-title">4. Conferir</h3>
+            <p class="card-text">Depois de cada correção, o app lê de novo o estado do Windows antes de dizer que deu certo.</p>
+          </div></div></div>
+        </div>
+        <p class="text-body-secondary mt-4 mb-0">No fim, um relatório do computador pode ser salvo em HTML ou TXT, inclusive numa pasta da rede.</p>
+      </div>
+    </section>
+
+    <section class="py-5 border-top reveal" id="capturas">
+      <div class="container">
+        <span class="label">02 · Imagens</span>
+        <h2 class="mt-1 mb-4"><span class="emoji" aria-hidden="true">📸</span> Telas do aplicativo</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+          <div class="col"><a href="assets/projetos/polokit/visao.png"><img class="media rounded-3" src="assets/projetos/polokit/visao.png" width="1280" height="720" loading="lazy" alt="Visão geral do PoloKit com um aviso e sete itens funcionando"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/ferramentas.png"><img class="media rounded-3" src="assets/projetos/polokit/ferramentas.png" width="1280" height="720" loading="lazy" alt="Página Ferramentas com relógio, PowerShell, atalhos, winget e Terminal"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/windowsupdate.png"><img class="media rounded-3" src="assets/projetos/polokit/windowsupdate.png" width="1280" height="720" loading="lazy" alt="Página do Windows Update com o estado de cada serviço"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/programas.png"><img class="media rounded-3" src="assets/projetos/polokit/programas.png" width="1280" height="720" loading="lazy" alt="Pesquisa por VLC na página Programas, com botões de instalar"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/relatorios.png"><img class="media rounded-3" src="assets/projetos/polokit/relatorios.png" width="1280" height="720" loading="lazy" alt="Resumo do computador, pronto para salvar"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/configuracoes.png"><img class="media rounded-3" src="assets/projetos/polokit/configuracoes.png" width="1280" height="720" loading="lazy" alt="Configurações de estilo, efeitos visuais e pastas"></a></div>
+          <div class="col"><a href="assets/projetos/polokit/limpeza.png"><img class="media rounded-3 media--contain" src="assets/projetos/polokit/limpeza.png" width="506" height="442" loading="lazy" alt="Novidade em teste: escolha das pastas temporárias a limpar"></a></div>
+        </div>
+        <p class="small text-body-secondary mt-3 mb-0">Nomes do computador, do usuário e das pastas foram trocados por exemplos. A limpeza de arquivos temporários é uma novidade ainda em teste.</p>
+      </div>
+    </section>
+
+    <section class="py-5 border-top reveal" id="historia">
+      <div class="container">
+        <span class="label">03 · História</span>
+        <h2 class="mt-1 mb-4"><span class="emoji" aria-hidden="true">📜</span> De script a aplicativo</h2>
+        <ul class="mb-0 text-body-secondary">
+          <li><strong>O começo:</strong> um arquivo .bat que instalava o winget nos computadores do laboratório. Funcionava, mas tudo saía em texto, e para achar um problema era preciso ler o registro inteiro.</li>
+          <li><strong>24/11/2026:</strong> o script vira um aplicativo com janela, em dois estilos visuais.</li>
+          <li><strong>25/11/2026:</strong> o primeiro teste completo no laboratório traz 30 observações. A principal: o app dizia “concluído” mesmo quando o comando tinha falhado. Desde a versão 0.5.0, conferir o resultado é regra do projeto.</li>
+          <li><strong>02/12/2026:</strong> a versão 0.5.2 permite interromper instalações e buscas com segurança.</li>
+          <li><strong>10/12/2026:</strong> versão 0.5.3, a 19ª, com ícones dos programas, escolha do que atualizar e mensagens do winget em português.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="py-5 border-top reveal" id="situacao">
+      <div class="container">
+        <span class="label">04 · Situação atual do projeto</span>
+        <h2 class="mt-1 mb-4"><span class="emoji" aria-hidden="true">🛠️</span> Em testes no laboratório</h2>
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <h3 class="h5 mb-3">O que já faz</h3>
+            <ul class="mb-0 text-body-secondary">
+              <li>Acerta data, hora e fuso pela hora da internet</li>
+              <li>Repara o PowerShell e os atalhos quebrados do menu Iniciar</li>
+              <li>Instala, atualiza e repara o winget e o Windows Terminal</li>
+              <li>Explica os erros do Windows Update e guia o reparo</li>
+              <li>Instala, atualiza e remove programas</li>
+              <li>Pede confirmação antes de mudar políticas, relógio ou Windows Update</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 class="h5 mb-3">O que vem a seguir</h3>
+            <ul class="mb-0 text-body-secondary">
+              <li>Testar a limpeza de arquivos temporários no laboratório (em andamento)</li>
+              <li>Verificar a saúde dos discos (em estudo)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top text-center text-body-secondary small">
+    <div class="container">© <span id="ano">2026</span> Joseph Monteiro · Feito com HTML, CSS, JavaScript e Bootstrap · Hospedado no GitHub Pages</div>
+  </footer>
+</body>
+</html>

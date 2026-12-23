@@ -17,6 +17,7 @@
 /* Imagens e vídeos dos projetos */
 .media { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .card video.media { border-radius: .8rem .8rem 0 0; }
+.media.media--contain { object-fit: contain; background: #1f1f1f; }
 .hero video.media { border-radius: .875rem; }
 
 /* Capturas ampliadas */
