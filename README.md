@@ -25,6 +25,7 @@ js/
   theme-init.js       aplica o tema salvo antes da página aparecer
   theme.js            botão de modo claro/escuro (data-bs-theme)
   videos.js           vídeos dos projetos tocam só quando estão na tela
+  preview.js          a capa do projeto vira vídeo ao passar o mouse
   lightbox.js         amplia as capturas de tela ao clicar
   animations.js       seções que aparecem ao rolar e menu ativo
   main.js             ponto de entrada

@@ -21,6 +21,10 @@ if (videos.length) import('./videos.js').then(({ initVideos }) => initVideos(vid
 const shots = document.querySelectorAll('#capturas a');
 if (shots.length) import('./lightbox.js').then(({ initLightbox }) => initLightbox(shots));
 
+// Capa do projeto que vira vídeo com o mouse em cima
+const previews = document.querySelectorAll('[data-preview]');
+if (previews.length) import('./preview.js').then(({ initPreviews }) => initPreviews(previews));
+
 // No celular, fecha o menu do Bootstrap ao clicar em um link
 const menu = document.getElementById('menu');
 if (menu && window.bootstrap) {
