@@ -9,6 +9,7 @@ Feito com **HTML, CSS, JavaScript e Bootstrap 5.3.3**, hospedado no **GitHub Pag
 ```
 index.html            página inicial
 sobre.html            formação e objetivo
+chunkfire.html        projeto Chunkfire (jogo voxel): vídeos, capturas e situação
 criacoes.html         galeria de texturas e mapas (VRChat)
 404.html              página "Game Over" para endereços que não existem (chuva de código + glitch)
 vendor/bootstrap/     Bootstrap 5.3.3 (arquivos locais + LICENSE MIT)
@@ -23,6 +24,8 @@ css/
 js/
   theme-init.js       aplica o tema salvo antes da página aparecer
   theme.js            botão de modo claro/escuro (data-bs-theme)
+  videos.js           vídeos dos projetos tocam só quando estão na tela
+  lightbox.js         amplia as capturas de tela ao clicar
   animations.js       seções que aparecem ao rolar e menu ativo
   main.js             ponto de entrada
   rain.js             chuva de código em <canvas> (404 e topo da página inicial), nas cores do tema
@@ -34,6 +37,7 @@ assets/
   fonts/inter/        Inter variável (.woff2) + OFL.txt
   fonts/jetbrains-mono/ JetBrains Mono 500 (.woff2) + OFL.txt
   fonts/8-bit-wonder/ fonte 8-BIT WONDER (Joiro Hatagaya, freeware) usada na chuva da 404, com README.TXT e 8-BIT WONDER.TXT originais
+  projetos/chunkfire/ capturas (.webp) e vídeos (.mp4) do Chunkfire
   criacoes/           imagens da galeria: texturas/ e mapas/ (criar ao adicionar a primeira imagem)
 perfil/, site/        versões antigas do README de perfil e do site, mantidas como histórico
 ```

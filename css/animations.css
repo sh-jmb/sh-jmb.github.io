@@ -146,3 +146,5 @@ body, .site-nav { transition: background-color .25s, border-color .25s, color .2
 }
 .lead.glow-text { --glow-base: var(--muted); }
 .glow-text.is-text-lit { --tr: 1; }
+/* emojis ficam fora do recorte do brilho, para manter as cores */
+.glow-text .emoji { -webkit-text-fill-color: initial; color: var(--bs-body-color); }

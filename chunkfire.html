@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Chunkfire | Joseph Monteiro</title>
+  <meta name="description" content="FPS voxel em desenvolvimento: dois times, uma maleta e um cenário totalmente destrutível.">
+  <meta name="theme-color" content="#f6f5fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0d14" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chunkfire | Joseph Monteiro">
+  <meta property="og:description" content="FPS voxel em desenvolvimento: dois times, uma maleta e um cenário totalmente destrutível.">
+  <meta property="og:url" content="https://sh-jmb.github.io/chunkfire.html">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://sh-jmb.github.io/assets/projetos/chunkfire/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chunkfire, FPS voxel em desenvolvimento">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Fontes (no próprio site) -->
+  <link rel="preload" href="assets/fonts/inter/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="js/theme-init.js"></script>
+  <script defer src="vendor/bootstrap/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <nav class="navbar navbar-expand-md sticky-top site-nav" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">&lt;sh-jmb<span>/</span>&gt;</a>
+      <div class="d-flex align-items-center gap-2 order-md-last">
+        <button class="theme-btn" id="tema" type="button" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">🌙</button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto me-md-3">
+          <li class="nav-item"><a class="nav-link" href="#jogo">O jogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#capturas">Capturas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#situacao">Situação</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5">
+    <div class="container">
+      <a class="back-link" href="index.html#projetos">← Voltar aos projetos</a>
+      <span class="label">Projeto · Em desenvolvimento (alpha)</span>
+      <h1 class="mt-2"><span class="grad">Chunkfire</span></h1>
+      <p class="lead mt-3">Um FPS de blocos em que dois times lutam por uma maleta. Construa sua defesa, cave seu caminho e derrube o que estiver na frente.</p>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+          <span class="badge rounded-pill chip-text px-3 py-2">Unity 6</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">C#</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">FPS voxel</span>
+          <span class="badge rounded-pill chip-text px-3 py-2">Gratuito</span>
+      </div>
+      <div class="mt-4">
+        <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/chunkfire/bots-na-cidade-capa.webp" src="assets/projetos/chunkfire/bots-na-cidade.mp4" aria-label="Soldados correndo pela praça da cidade em Chunkfire" data-auto></video>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="py-5 border-top reveal" id="jogo">
+      <div class="container">
+        <span class="label">01 · O jogo</span>
+        <h2 class="mt-1 mb-3"><span class="emoji" aria-hidden="true">🧱</span> Atire, cave e construa</h2>
+        <p class="text-body-secondary mw-prose mb-4">O Chunkfire é um jogo de tiro em primeira pessoa que estou desenvolvendo do zero na Unity. Dois times disputam uma maleta por cidades, florestas, neve e deserto, enquanto o dia vira noite e o clima muda, com chuva, nevasca e tempestade de areia. A inspiração vem de Ace of Spades e OpenSpades.</p>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col"><div class="card h-100">
+            <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/chunkfire/predio-desabando-capa.webp" src="assets/projetos/chunkfire/predio-desabando.mp4" aria-label="Cenário destrutível" data-auto></video>
+            <div class="card-body">
+              <h3 class="h5 card-title">Cenário destrutível</h3>
+              <p class="card-text">Com tiros, granadas e a pá, você abre caminho por onde quiser. Sem apoio, o que está em cima desaba, até um prédio inteiro.</p>
+            </div>
+          </div></div>
+          <div class="col"><div class="card h-100">
+            <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/chunkfire/combate-na-cidade-capa.webp" src="assets/projetos/chunkfire/combate-na-cidade.mp4" aria-label="Combate em primeira pessoa" data-auto></video>
+            <div class="card-body">
+              <h3 class="h5 card-title">Combate em primeira pessoa</h3>
+              <p class="card-text">Escolha entre sniper, escopeta, submetralhadora e pistola, e ainda conte com granada e pá. Nos tiros longos, compense a queda da bala.</p>
+            </div>
+          </div></div>
+          <div class="col"><div class="card h-100">
+            <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/chunkfire/construir-capa.webp" src="assets/projetos/chunkfire/construir.mp4" aria-label="Construa a sua proteção" data-auto></video>
+            <div class="card-body">
+              <h3 class="h5 card-title">Construa a sua proteção</h3>
+              <p class="card-text">Erga muros e pontes bloco a bloco, escolhendo entre 64 cores.</p>
+            </div>
+          </div></div>
+          <div class="col"><div class="card h-100">
+            <video class="media" controls muted loop playsinline preload="none" poster="assets/projetos/chunkfire/dia-e-noite-capa.webp" src="assets/projetos/chunkfire/dia-e-noite.mp4" aria-label="Dia e noite" data-auto></video>
+            <div class="card-body">
+              <h3 class="h5 card-title">Dia e noite</h3>
+              <p class="card-text">Quando o sol se põe, as ruas se iluminam e os soldados acendem as lanternas.</p>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 border-top reveal" id="capturas">
+      <div class="container">
+        <span class="label">02 · Capturas</span>
+        <h2 class="mt-1 mb-4"><span class="emoji" aria-hidden="true">📸</span> Capturas de tela</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+          <div class="col"><a href="assets/projetos/chunkfire/canion.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/canion.webp" width="1280" height="720" loading="lazy" alt="Ponte de madeira sobre um cânion com rio, no deserto"></a></div>
+          <div class="col"><a href="assets/projetos/chunkfire/cidade.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/cidade.webp" width="1280" height="720" loading="lazy" alt="Praça da cidade com cerejeiras e prédios"></a></div>
+          <div class="col"><a href="assets/projetos/chunkfire/neve.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/neve.webp" width="1280" height="720" loading="lazy" alt="Ruínas de pedra entre pinheiros cobertos de neve"></a></div>
+          <div class="col"><a href="assets/projetos/chunkfire/noite.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/noite.webp" width="1280" height="720" loading="lazy" alt="Cidade à noite, com as janelas acesas"></a></div>
+          <div class="col"><a href="assets/projetos/chunkfire/caverna.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/caverna.webp" width="1280" height="720" loading="lazy" alt="Soldado com a maleta numa caverna de cogumelos luminosos"></a></div>
+          <div class="col"><a href="assets/projetos/chunkfire/base-militar.webp"><img class="media rounded-3" src="assets/projetos/chunkfire/base-militar.webp" width="1280" height="720" loading="lazy" alt="Base militar do time azul"></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 border-top reveal" id="situacao">
+      <div class="container">
+        <span class="label">03 · Situação</span>
+        <h2 class="mt-1 mb-4"><span class="emoji" aria-hidden="true">🛠️</span> Em que pé está</h2>
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <h3 class="h5 mb-3">O que já funciona</h3>
+            <ul class="mb-0 text-body-secondary">
+              <li>Destruição de paredes, árvores e prédios inteiros</li>
+              <li>Construção com blocos em 64 cores</li>
+              <li>Quatro armas, granada e pá, com luneta que amplia só na lente</li>
+              <li>Capture a Bandeira disputado com uma maleta, contra bots em três dificuldades</li>
+              <li>Mapas gerados que combinam floresta, deserto, neve e cidade</li>
+              <li>Ciclo de dia e noite e clima próprio de cada região</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 class="h5 mb-3">O que vem depois</h3>
+            <ul class="text-body-secondary">
+              <li>Multijogador em servidor dedicado (em desenvolvimento)</li>
+              <li>Mais mapas e ajustes até a versão 1.0</li>
+            </ul>
+            <p class="text-body-secondary mb-0">Plataformas planejadas: Windows e Linux, com realidade virtual em estudo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top text-center text-body-secondary small">
+    <div class="container">© <span id="ano">2026</span> Joseph Monteiro · Feito com HTML, CSS, JavaScript e Bootstrap · Hospedado no GitHub Pages</div>
+  </footer>
+</body>
+</html>

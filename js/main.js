@@ -13,6 +13,14 @@ initTouchGlow();
 const heroRain = document.getElementById('hero-chuva');
 if (heroRain) import('./rain.js').then(({ initRain }) => initRain(heroRain));
 
+// Vídeos dos projetos (só carrega nas páginas que têm)
+const videos = document.querySelectorAll('video[data-auto]');
+if (videos.length) import('./videos.js').then(({ initVideos }) => initVideos(videos));
+
+// Zoom nas capturas de tela (só na página que as tem)
+const shots = document.querySelectorAll('#capturas a');
+if (shots.length) import('./lightbox.js').then(({ initLightbox }) => initLightbox(shots));
+
 // No celular, fecha o menu do Bootstrap ao clicar em um link
 const menu = document.getElementById('menu');
 if (menu && window.bootstrap) {
@@ -23,3 +31,6 @@ if (menu && window.bootstrap) {
 
 const year = document.getElementById('ano');
 if (year) year.textContent = String(new Date().getFullYear());
+
+// Impede arrastar links, imagens e cards
+document.addEventListener('dragstart', (event) => event.preventDefault());

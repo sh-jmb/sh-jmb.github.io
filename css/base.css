@@ -27,3 +27,6 @@ h2 { font-weight: 700; letter-spacing: -.02em; }
 .label { font-family: var(--font-mono); font-size: .8rem; color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
 .lead { color: var(--muted); max-width: 640px; }
 .mw-prose { max-width: 720px; }
+
+/* Impede selecionar e copiar o texto do site */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
